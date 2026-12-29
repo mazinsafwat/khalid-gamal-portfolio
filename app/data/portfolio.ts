@@ -83,10 +83,6 @@ export const ui = {
     ar: 'أقيم في القاهرة، مصر، ومتاح للانتقال. تواصل معي بالبريد الإلكتروني أو الهاتف، أو تجدني على GitHub وLinkedIn.',
   },
   location: { en: 'Cairo, Egypt — open to relocation', ar: 'القاهرة، مصر — متاح للانتقال' },
-  footer: {
-    en: 'Khalid Gamal — Flutter Developer. Built with Nuxt, PrimeVue and Tailwind CSS.',
-    ar: 'خالد جمال — مطوّر Flutter. بُني باستخدام Nuxt وPrimeVue وTailwind CSS.',
-  },
   seoTitle: {
     en: 'Khalid Gamal — Flutter Developer',
     ar: 'خالد جمال — مطوّر Flutter',
