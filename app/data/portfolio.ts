@@ -10,6 +10,8 @@ export interface Project {
   name: string
   downloads: string
   gradient: string
+  image: string
+  icon: string
   description: Localized
   links: StoreLink[]
 }
@@ -97,7 +99,7 @@ export const ui = {
 
 export const projects: Project[] = [
   {
-    name: 'MY LOCATION', downloads: '500+', gradient: 'from-sky-600 to-cyan-400',
+    name: 'MY LOCATION', downloads: '500+', gradient: 'from-sky-600 to-cyan-400', image: '/projects/my-location.jpg', icon: '/projects/my-location-icon.jpg',
     description: {
       en: 'On-demand car wash platform with separate customer and provider apps: real-time tracking, automated order assignment, booking workflows, electronic payments, ratings and complaints.',
       ar: 'منصة غسيل سيارات عند الطلب بتطبيقين منفصلين للعميل ومقدّم الخدمة: تتبّع فوري، وإسناد تلقائي للطلبات، وسير عمل للحجز، ودفع إلكتروني، وتقييمات وشكاوى.',
@@ -110,7 +112,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'D-Bikes', downloads: '1000+', gradient: 'from-violet-600 to-pink-500',
+    name: 'D-Bikes', downloads: '1000+', gradient: 'from-violet-600 to-pink-500', image: '/projects/d-bikes.jpg', icon: '/projects/d-bikes-icon.jpg',
     description: {
       en: 'Auction-based marketplace for motorcycles, bicycles, boats, yachts and accessories, with product listings, bidding workflows, and buying and selling.',
       ar: 'سوق مزادات للدراجات النارية والهوائية والقوارب واليخوت والإكسسوارات، مع قوائم منتجات وسير عمل للمزايدة والبيع والشراء.',
@@ -121,7 +123,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'Ejark App', downloads: '500+', gradient: 'from-emerald-600 to-teal-400',
+    name: 'Ejark App', downloads: '500+', gradient: 'from-emerald-600 to-teal-400', image: '/projects/ejark.jpg', icon: '/projects/ejark-icon.jpg',
     description: {
       en: 'Real estate marketplace for property sales and rentals in Saudi Arabia, with Google Maps integration, property discovery and electronic payments.',
       ar: 'سوق عقارات لبيع وتأجير العقارات في السعودية، مع دمج خرائط Google واكتشاف العقارات والدفع الإلكتروني.',
@@ -132,7 +134,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'Athathy', downloads: '1000+', gradient: 'from-amber-500 to-red-500',
+    name: 'Athathy', downloads: '1000+', gradient: 'from-amber-500 to-red-500', image: '/projects/athathy.jpg', icon: '/projects/athathy-icon.jpg',
     description: {
       en: 'Furniture marketplace with advertisement management, promoted listings, commission agreements and admin-defined promotional packages.',
       ar: 'سوق أثاث مع إدارة الإعلانات، والقوائم المروّجة، واتفاقيات العمولة، وباقات ترويجية يحددها المسؤول.',
@@ -143,7 +145,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'Serva', downloads: '100+', gradient: 'from-indigo-600 to-sky-400',
+    name: 'Serva', downloads: '100+', gradient: 'from-indigo-600 to-sky-400', image: '/projects/serva.jpg', icon: '/projects/serva-icon.jpg',
     description: {
       en: 'Multi-service marketplace with separate customer and provider apps: location-based service discovery, provider profiles, reviews and in-app communication. Both apps passed 100+ downloads each.',
       ar: 'سوق خدمات متعدد بتطبيقين منفصلين للعميل ومقدّم الخدمة: اكتشاف الخدمات حسب الموقع، وملفات مقدّمي الخدمة، والتقييمات، والتواصل داخل التطبيق. تجاوز كل تطبيق ١٠٠ تحميل.',
@@ -156,7 +158,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'Maison Care', downloads: '500+', gradient: 'from-rose-500 to-fuchsia-500',
+    name: 'Maison Care', downloads: '500+', gradient: 'from-rose-500 to-fuchsia-500', image: '/projects/maison-care.jpg', icon: '/projects/maison-care-icon.jpg',
     description: {
       en: 'Beauty and wellness platform with appointment scheduling, consultant selection, in-app communication, product browsing and promotional offers.',
       ar: 'منصة تجميل وعافية مع حجز المواعيد، واختيار الاستشاري، والتواصل داخل التطبيق، وتصفح المنتجات، والعروض الترويجية.',
@@ -167,7 +169,7 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: 'Anaam', downloads: '100+', gradient: 'from-lime-600 to-emerald-500',
+    name: 'Anaam', downloads: '100+', gradient: 'from-lime-600 to-emerald-500', image: '/projects/anaam.jpg', icon: '/projects/anaam-icon.jpg',
     description: {
       en: 'Multilingual livestock marketplace with direct negotiations, transportation and veterinary service bookings, real-time notifications and user ratings.',
       ar: 'سوق مواشٍ متعدد اللغات مع تفاوض مباشر، وحجز خدمات النقل والبيطرة، وإشعارات فورية، وتقييمات المستخدمين.',
