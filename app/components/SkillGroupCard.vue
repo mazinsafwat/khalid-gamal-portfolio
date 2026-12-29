@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import type { SkillGroup } from '~/data/portfolio'
 
-defineProps<{ group: SkillGroup }>()
+defineProps<{ group: SkillGroup, index?: number }>()
 const { locale } = useLocale()
 </script>
 
 <template>
   <Card
+    v-reveal="(index ?? 0) % 3 * 80"
     class="rounded-2xl border border-slate-200 shadow-sm dark:border-slate-800"
   >
     <template #content>

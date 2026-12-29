@@ -15,7 +15,7 @@ const { locale } = useLocale()
           </span>
         </template>
         <template #content="{ item }">
-          <Card class="mb-8 rounded-2xl border border-slate-200 shadow-sm dark:border-slate-800">
+          <Card v-reveal class="mb-8 rounded-2xl border border-slate-200 shadow-sm dark:border-slate-800">
             <template #content>
               <div class="flex flex-wrap items-baseline justify-between gap-2">
                 <h3 class="text-[1.1875rem] font-bold">{{ item.role[locale] }} · <span dir="ltr">{{ item.company }}</span></h3>

@@ -8,7 +8,7 @@ const { locale } = useLocale()
   <section id="education" class="scroll-mt-20 bg-white dark:bg-[#0e1830]">
     <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
       <SectionHeading :kicker="ui.educationKicker[locale]" :title="ui.educationTitle[locale]" />
-      <Card class="max-w-3xl rounded-3xl border border-slate-200 shadow-sm dark:border-slate-800">
+      <Card v-reveal class="max-w-3xl rounded-3xl border border-slate-200 shadow-sm dark:border-slate-800">
         <template #content>
           <div class="flex flex-wrap items-start gap-4">
             <span class="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-600 to-teal-500 text-white">

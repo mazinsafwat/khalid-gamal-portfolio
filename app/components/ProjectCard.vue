@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ui, type Project } from '~/data/portfolio'
 
-defineProps<{ project: Project }>()
+defineProps<{ project: Project, index?: number }>()
 const { locale } = useLocale()
 
 function linkLabel(link: Project['links'][number]) {
@@ -12,12 +12,14 @@ function linkLabel(link: Project['links'][number]) {
 
 <template>
   <Card
+    v-reveal="(index ?? 0) % 3 * 90"
     class="overflow-hidden rounded-3xl border border-slate-200 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800"
     :pt="{ body: { class: 'p-0' }, content: { class: 'p-0' } }"
   >
     <template #content>
-      <div :class="['flex h-36 items-center justify-center bg-gradient-to-br', project.gradient]">
-        <Avatar :label="project.name.charAt(0)" size="xlarge" shape="circle" class="bg-white/20 text-3xl font-extrabold text-white" />
+      <div :class="['relative h-48 overflow-hidden bg-gradient-to-br', project.gradient]">
+        <img :src="project.image" :alt="`${project.name} app screenshot`" loading="lazy" class="size-full object-cover">
+        <img :src="project.icon" :alt="`${project.name} app icon`" loading="lazy" class="absolute bottom-3 start-3 size-12 rounded-xl shadow-lg ring-2 ring-white/80">
       </div>
       <div class="p-5">
         <div class="flex flex-wrap items-center justify-between gap-2">

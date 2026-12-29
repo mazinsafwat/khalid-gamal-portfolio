@@ -15,8 +15,8 @@ const channels = computed(() => [
   <section id="contact" class="hero-glow scroll-mt-20">
     <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
       <SectionHeading :kicker="ui.contactKicker[locale]" :title="ui.contactTitle[locale]" />
-      <p class="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">{{ ui.contactText[locale] }}</p>
-      <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+      <p v-reveal class="max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">{{ ui.contactText[locale] }}</p>
+      <div v-reveal="120" class="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Button
           v-for="channel in channels" :key="channel.label" as="a" :href="channel.href"
           :target="channel.href.startsWith('http') ? '_blank' : undefined" rel="noopener"
