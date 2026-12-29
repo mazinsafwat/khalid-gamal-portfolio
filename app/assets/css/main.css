@@ -19,7 +19,10 @@
       radial-gradient(36rem 20rem at 85% 0%, rgb(14 165 233 / .16), transparent 65%),
       radial-gradient(28rem 18rem at 0% 100%, rgb(20 184 166 / .14), transparent 65%);
   }
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease-out, transform .6s ease-out; }
+  .reveal-in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
   }
 }
